@@ -40,7 +40,7 @@ lock:  ## Gera/atualiza o uv.lock
 	uv lock
 
 export:  ## Exporta requirements.txt (para quem usa pip)
-	uv export --no-hashes -o requirements.txt
+	uv export --no-hashes --frozen -o requirements.txt
 
 # --- Pipeline ---------------------------------------------------------------
 ingest:  ## Bronze: baixa Tesouro Transparente + Selic/IPCA (BCB SGS), com cache local

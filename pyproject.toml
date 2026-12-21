@@ -9,7 +9,7 @@ name = "simulador-tesouro-direto"
 version = "0.1.0"
 description = "Curva de juros histórica e simulador de rentabilidade real do Tesouro Direto (Polars + Streamlit)."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.10, <3.15"
 license = { text = "MIT" }
 authors = [{ name = "Luan Freitas", email = "luan.mgf@gmail.com" }]
 keywords = ["tesouro-direto", "curva-de-juros", "renda-fixa", "polars", "streamlit", "ipca", "selic"]
