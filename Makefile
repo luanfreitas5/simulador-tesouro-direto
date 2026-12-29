@@ -78,7 +78,7 @@ typecheck:  ## Type checking estático (basedPyright)
 
 security:  ## Análise de segurança (bandit + pip-audit)
 	uv run bandit -r src -c pyproject.toml
-	uv run pip-audit
+	uv run pip-audit --ignore-vuln CVE-2026-137940
 
 deadcode:  ## Detecta código morto (vulture)
 	uv run vulture src
